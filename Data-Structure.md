@@ -24,7 +24,7 @@ At this stage, a new class has been created and is called: Algorithms. It contai
 The first algorithm needed is that which randomly generates a tree and has as a signature:
 `public Tree RandomTree(Tree t, int nbVertices, int nbChildren = 4)` . It enables to generate a tree, while specifying the number of vertices we want it to contain, as well as the maximum number of children per vertex. (It is 4 by default).
 
-### Property Tree
+### Property Tree ([Issues](https://github.com/openalea-incubator/csMTG/labels/property))
 
 Once the Tree coded and the Unit tests passed, the second step consists of adding new properties to the regular tree in order to adapt it to what we need.
 Therefore, we have written a new class PropertyTree which inherits from the previous class Tree, but has a new important attribute which is : properties. The latter is a nested dictionary:
@@ -41,5 +41,6 @@ The main functions used in order to set a property tree are as follow:
 * `public void AddVertexProperties(int vertexId, Dictionary<string,dynamic> namesValues)` -> Add a set of properties to the specified vertex.
 * `public void RemoveVertexProperties(int vertexId)` -> Remove all properties for a vertex.
 * `public Dictionary<string,dynamic> GetVertexProperty(int vertexId)` -> Returns all properties for a vertex.
+* `public int AddChild(int parentId, Dictionary<string, dynamic> namesValues, int childId = -1)` -> Extends the Tree's function through adding the properties as well to the new child.
 
 ### MTG
