@@ -5,6 +5,6 @@ Welcome to the Wiki for this project: Representing MTG data structures and algor
 This wiki contains the following sections:
 
 * [Roadmap] (https://github.com/openalea-incubator/csMTG/wiki/Roadmap)
-
-
-
+* [Guidelines] (https://github.com/openalea-incubator/csMTG/wiki/Guidelines)
+* [Data Structure] (https://github.com/openalea-incubator/csMTG/wiki/Data-Structure)
+* [Unit Testing] (https://github.com/openalea-incubator/csMTG/wiki/Unit-testing)
