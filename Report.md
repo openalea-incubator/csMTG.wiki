@@ -24,7 +24,7 @@ In order to make the task of creating a tree easier, we have written, in a separ
 
 Below is a code snippet of what can be done with the code created so far:
 
-#### Random generation of a Tree of 50000 vertices with at max 9 children per vertex.
+**Random generation of a Tree of 50000 vertices with at max 9 children per vertex.**
 
 ```c#
 Tree t = new Tree();
