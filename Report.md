@@ -1,6 +1,12 @@
-### Progress Report
+## Progress Report
 
 In order to be able to represent an MTG structure in C#, many building blocks are needed. The following document mainly describes the steps which have been taken so far. It is to note that all code is written in C#, commented and verified though Unit tests.
+
+### Methodology
+
+As mentioned in the paragraph, the programming language used in this project is C# on Microsoft's Visual Studio 2015. [Microsoft Developer Network](https://msdn.microsoft.com/en-us/library/kx37x362.aspx) is a well-documented website which explains everything about the language for beginners as well as professional developers. Since it is considered as a reference in coding with C#, we followed the style guide dictated by Microsoft. For more details, visit the wiki page about the [Guidelines](https://github.com/openalea-incubator/csMTG/wiki/Guidelines).
+
+A good code is one that can work well in different scenarios. Therefore, for each function implemented, Unit tests are written in parallel to assert that the function returns the expected results in different case scenarios. An example of how the Unit tests are handled can be found in the [Unit Tests' wiki page](https://github.com/openalea-incubator/csMTG/wiki/Unit-testing).
 
 ### Tree Graph
 
