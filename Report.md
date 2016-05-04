@@ -15,21 +15,29 @@ In order to make the task of creating a tree easier, we have written, in a separ
 
 Below is a code snippet of what can be done with the code created so far:
 
-` Tree t = new Tree();`
+#### Random generation of a Tree of 50000 vertices with at max 9 children per vertex.
 
-` int numberOfExpectedVertices = 50000;`
+```c#
+Tree t = new Tree();
+int numberOfExpectedVertices = 50000;
+int maximumNbChildren = 9;
+t = algorithm.RandomTree(t, numberOfExpectedVertices, maximumNbChildren);
+/// Now t.NbVertices() == numberOfExpectedVertices
 
-` int maximumNbChildren = 9;`
+```
+**Edition of the Tree vertex by vertex**
 
-` t = algorithm.RandomTree(t, numberOfExpectedVertices, maximumNbChildren);`
+We can add children to this tree and replace the parents. 
 
-` Debug.Assert(t.NbVertices() == numberOfExpectedVertices);`
+```c# 
+int newChild = t.AddChild(1500);
+``` 
+will add a child to the vertex number 1500.
 
-We can add children to this tree and replace the parents. For example:
-
-` int newChild = t.AddChild(1500);` will add a child to the vertex number 1500.
-
-` t.ReplaceParent( 2000 , newChild);` will change the parent of the vertex we have just created in the line above into 2000.
+```c# 
+t.ReplaceParent( 2000 , newChild);
+```
+will change the parent of the vertex we have just created in the line above into 2000.
 
 ### Property Tree
 
@@ -41,7 +49,7 @@ Similarly to the tree graph, the random tree generator automatically adds the pr
 
 ### Next steps
 
-Now that we have coded the Tree Graph and the Property Tree, and before moving to the MTG, we need to set algorithms to traverse the tree. Therefore, the next steps are:
+Now that we have coded the Tree Graph and the Property Tree, and before moving to the MTG, we need to implement algorithms to traverse the tree. Therefore, the next steps are:
 * Implement algorithms to traverse the tree in preorder and postorder.
 * Write a function to display the created tree on the console.
 * Export the graph in formats which enable its visualization.
