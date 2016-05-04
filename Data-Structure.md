@@ -11,14 +11,13 @@ First, we will get interested in representing a tree graph through the following
 
 The main functions used in the process are as follow:
 
-* `private int NewId()` -> Generates a unique new identifier.
-* `public int NbChildren(int vertexId)` -> Returns the number of children for the vertex in the parameter.
-* `public int? Parent(int vertexId)` -> Returns the identifier of the parent. (Or null if the vertex doesn't exist)
-* `public List<int> Children(int vertexId)` -> Returns the list of the vertex's children.
-* `public int NbVertices()` -> Returns the number of vertices in the tree.
-* `public int AddChild(int parentId, int childId = -1)` -> Adds a new child to a parent.
+* `int NbChildren(int vertexId)` -> Returns the number of children for the vertex in the parameter.
+* `int? Parent(int vertexId)` -> Returns the identifier of the parent. (Or null if the vertex doesn't exist)
+* `List<int> Children(int vertexId)` -> Returns the list of the vertex's children.
+* `int NbVertices()` -> Returns the number of vertices in the tree.
+* `int AddChild(int parentId, int childId = -1)` -> Adds a new child to a parent.
 * `void ReplaceParent(int parentId, int childId)` -> Replaces the child's parent with the one in the parameters.
-* `public void RemoveVertex(int vertexId, bool reparentChild)` -> Deletes a vertex and reparent its childre (if true).
+* `void RemoveVertex(int vertexId, bool reparentChild)` -> Deletes a vertex and reparent its childre (if true).
 
 At this stage, a new class has been created and is called: Algorithms. It contains, as its name suggests, the main algorithms used for generating our classes.
 The first algorithm needed is that which randomly generates a tree and has as a signature:
@@ -33,14 +32,14 @@ The dictionary's key is the name of the property (String). Then, for each key, t
 
 The main functions used in order to set a property tree are as follow: 
 
-* `public Dictionary<string,Dictionary<int,dynamic>> Properties()` -> Returns all the properties. (Accessor of the properties' attribute).
-* `public List<string> PropertyNames()` -> Returns the names of the properties contained in the dictionary.
-* `public Dictionary<int,dynamic> Property(string name)` -> Returns all the vertices with the specified property, and their values.
-* `public void AddProperty(string name)` -> Add a new property (Without assigning any vertex to it).
-* `public void RemoveProperty(string name)` -> Remove a property (As well as all related vertices and their values).
-* `public void AddVertexProperties(int vertexId, Dictionary<string,dynamic> namesValues)` -> Add a set of properties to the specified vertex.
-* `public void RemoveVertexProperties(int vertexId)` -> Remove all properties for a vertex.
-* `public Dictionary<string,dynamic> GetVertexProperty(int vertexId)` -> Returns all properties for a vertex.
-* `public int AddChild(int parentId, Dictionary<string, dynamic> namesValues, int childId = -1)` -> Extends the Tree's function through adding the properties as well to the new child.
+* `Dictionary<string,Dictionary<int,dynamic>> Properties()` -> Returns all the properties. (Accessor of the properties' attribute).
+* `List<string> PropertyNames()` -> Returns the names of the properties contained in the dictionary.
+* `Dictionary<int,dynamic> Property(string name)` -> Returns all the vertices with the specified property, and their values.
+* `void AddProperty(string name)` -> Add a new property (Without assigning any vertex to it).
+* `void RemoveProperty(string name)` -> Remove a property (As well as all related vertices and their values).
+* `void AddVertexProperties(int vertexId, Dictionary<string,dynamic> namesValues)` -> Add a set of properties to the specified vertex.
+* `void RemoveVertexProperties(int vertexId)` -> Remove all properties for a vertex.
+* `Dictionary<string,dynamic> GetVertexProperty(int vertexId)` -> Returns all properties for a vertex.
+* `int AddChild(int parentId, Dictionary<string, dynamic> namesValues, int childId = -1)` -> Extends the Tree's function through adding the properties as well to the new child.
 
 ### MTG
